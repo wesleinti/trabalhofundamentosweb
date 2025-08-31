@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weslei Nunes - Suporte TI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Inicio</a> 
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a> 
+            </li>
+            <li>
+                <a href="#formacao" class="menu-link">Formação</a> 
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a> 
+            </li>
+            <li>
+                <a href="#contato" class="menu-link">Contato</a> 
+            </li>            
+        </ul> 
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+        
+        <img src="img/weslei.png" alt="Foto de Weslei" class="foto-perfil">
+        <h1>Weslei Nunes</h1>
+        <p class="paragrafo-cabecalho">Suporte TI</p>
+        
+    </main>
+
+    <section id="sobre" class="secoes">
+        <h2 class="titulos">Sobre mim</h2>
+        <div class="conteudo">
+            <p class="sobre-paragrafo">
+                Meu nome é Weslei Nunes e atualmente curso Análise e Desenvolvimento de Sistemas na Uninter. Estou no primeiro semestre, mas já possuo uma sólida experiência prática na área de tecnologia. Atuo há mais de 7 anos com suporte em redes, servidores e usuários, desenvolvendo habilidades essenciais para lidar com infraestrutura, segurança e administração de sistemas.
+            </p>
+
+            <br>
+
+            <p class="sobre-paragrafo">
+                Nos últimos 4 anos, tenho trabalhado de forma mais aprofundada com redes Mikrotik, o que me proporcionou conhecimento avançado em gerenciamento e otimização de redes corporativas. Também possuo experiência na administração de servidores Linux e Windows, oferecendo suporte, configuração e monitoramento para ambientes de pequeno e médio porte.
+            </p>
+
+            <br>
+
+            <p class="sobre-paragrafo">
+                Minha trajetória combina prática profissional com busca constante por atualização, pois acredito que a tecnologia evolui rapidamente e exige um aprendizado contínuo. Tenho interesse em ampliar meus conhecimentos em desenvolvimento de sistemas, inteligência artificial e análise de dados, áreas que considero fundamentais para o futuro da TI.
+            </p>
+
+            <br>
+
+            <p class="sobre-paragrafo">
+                Meu objetivo é crescer como profissional, unindo conhecimento técnico, visão estratégica e capacidade de resolução de problemas para entregar soluções eficazes em tecnologia.
+            </p>
+        </div>
+    </section>
+
+    <section id="formacao" class="secoes">
+        <h2 class="titulos">Formação</h2>
+        <div class="formacao-conteudo">
+
+            <div class="formacao-card">
+                <img src="img/senac.png" alt="senac" class="formacao-imagem">
+                <div class="caixa-texto-formacao">
+                    <h3 class="info-formacao">Técnico de Informática</h3>
+                    <p class="paragrafo-formacao">
+                        Curso profissionalizante de informática no SENAC RJ.
+                    </p>
+                </div>    
+            </div>
+
+            <div class="formacao-card">
+                <img src="img/uninter.png" alt="uninter" class="formacao-imagem">
+                <div class="caixa-texto">
+                    <h3 class="info-formacao">Análise e desenvolvimento de Sistemas</h3>
+                    <p class="paragrafo-formacao">
+                        Graduação em Análise e Desenvolvimento de Sistemas na Uninter.
+                    </p>
+                    <br>
+                    <h3 class="info-formacao">Cursando Inglês</h3>
+                    
+                </div>   
+            </div>
+    
+        </div>
+    </section>
+
+    <section id="projetos" class="secoes">
+        <h2 class="titulos">Meus Projetos</h2>
+        <div class="conteudo">
+
+            <div class="projetos-card">
+                
+                <div class="caixa-texto">
+                    <a href="https://wesleinti.github.io/calendariojs/" class="projetos-link">
+                        <h3 class="info-projetos">
+                            Calendário em JavaScript
+                        </h3>
+                        <p class="paragrafo-projeto">
+                            Este foi um objeto de estudo com material retirado do Youtube.
+                        </p>
+                    </a>
+                </div>    
+            </div>
+
+            <div class="projetos-card">
+                
+                <div class="caixa-texto">
+                    <a href="https://wesleinti.github.io/trabalho-fds/" class="projetos-link">
+                        <h3 class="info-projetos">
+                            Trabalho Fundamentos de Sistemas
+                        </h3>
+                        <p class="paragrafo-projeto">
+                            Este foi meu primeiro trabalho publicado em HTML e CSS pela Uninter.
+                        </p>
+                    </a>
+                </div>    
+            </div>
+
+             <div class="projetos-card">
+                
+                <div class="caixa-texto">
+                    <a href="https://wesleinti.github.io/formulario/" class="projetos-link">
+                        <h3 class="info-projetos">
+                            Exercicio Formulário
+                        </h3>
+                        <p class="paragrafo-projeto">
+                            Este foi mais um objeto de estudo. Uma página com formulário criado em HTML.
+                        </p>
+                    </a>
+                </div>    
+            </div>      
+        </div>
+    </section>
+
+    <section id="contato" class="secoes">
+        <h2 class="titulos">Contato</h2>
+        <form class="formulario-contato" id="formulario" action="">
+            
+            <div class="grupo-form">
+                <input type="text" class="campo-form" id="nome" placeholder="Digite seu nome">
+            </div>
+
+            <div class="grupo-form">
+                <input type="email" class="campo-form" id="email" placeholder="Digite seu email">
+            </div>
+            
+            <div class="grupo-form">
+                <textarea placeholder="Digite sua mensagem" class="campo-form" rows="6" id="mensagem"></textarea>
+            </div>
+
+            <button type="button" class="botao-form" onclick="enviaDados()"> Enviar</button>
+            
+        </form>
+
+
+    </section>
+    
+    <script>
+
+        function enviaDados(){
+        let nome = document.getElementById("nome").value;
+        let email = document.getElementById("email").value;
+        let mensagem = document.getElementById("mensagem").value;
+
+        localStorage.setItem("nome", nome);
+        localStorage.setItem("email", email);
+        localStorage.setItem("mensagem", mensagem);
+        }
+    </script>
+</body>
+</html>

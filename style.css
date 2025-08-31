@@ -1,0 +1,229 @@
+/*Estilo geral*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+html{
+    scroll-behavior: smooth;
+
+}
+
+/*Definindo variáveis para paleta de cores utilizadas com frequencia*/
+:root{
+    --primaria: #4f46e5;
+    --secundaria: #7c3aed;
+    --escuro: #0f172a;
+    --claro: #e2e8f0;
+    --vidro: rgba(255, 255, 255, 0.1);
+}
+
+body{
+    background-color: var(--escuro);
+    color: var(--claro);
+}
+
+/*Estilo menu de navegação*/
+.navegacao{
+    position: fixed;
+    top: 0;
+    background-color: rgba(15, 23, 42, 0.8);
+    width: 100%;
+    z-index: 100;
+    padding: 1.5rem;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.menu-link{
+    text-decoration: none;
+    color: var(--claro);
+    font-weight: 900;
+    position: relative;
+    padding: 0.5rem;
+}
+
+.menu-link:hover{
+    background: linear-gradient(90deg, var(--primaria), var(--secundaria));
+    transition: width 0.5s ease;
+    border-radius: 8px;
+
+}
+
+/*Secão principal*/
+.cabecalho{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.paragrafo-cabecalho{
+    font-size: 2rem;
+}
+
+.foto-perfil{
+    width: 500px;
+    height: 500px;
+    box-shadow: 0 0 20px rgba(79, 70, 229, 0.3);
+    border-radius: 50%;
+    border: 4px solid var(--vidro);
+}
+
+h1{
+    font-size: 3.5rem;
+    color: var(--primaria);
+    font-weight: bold;
+}
+
+/*Formatação comum para todas as seções*/
+.secoes{
+    padding: 6rem 2rem;
+}
+
+/*Formatação comum para todos os títulos*/
+.titulos{
+    font-size: 3rem;
+    color: var(--claro);
+    text-align: center;
+    margin-bottom: 20px;    
+}
+
+/*Formatação comum para todos os conteúdos*/
+.conteudo{
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 16px;
+    border: 1px solid var(--vidro);
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/*Formatação Sobre Mim*/
+.sobre-paragrafo{
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/*Formatação para seção formação*/
+.formacao-conteudo{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;    
+}
+
+.formacao-card{
+    background: rgba(255,255,255,0.05);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    border: 1px solid var(--vidro);
+    overflow: hidden;
+    transition: all 0.5s ease;
+}
+
+.formacao-card:hover{
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.8);
+    transform: translateY(-10px) scale(1.03);
+}
+
+.formacao-imagem{
+    height: 330px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.info-formacao{
+    margin-bottom: 5px;
+}
+
+.paragrafo-formacao{
+    color: rgba(226, 232, 240, 0.8);
+    line-height: 1.25rem;
+}
+
+/*Formatação para textos nas caixas*/
+.caixa-texto{
+    padding: 1.5rem;
+}
+
+/*Formatação para seção projetos*/
+.projetos-card{
+    background: rgba(255,255,255,0.005);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    border: 1px solid var(--vidro);
+    overflow: hidden;
+    transition: all 0.5s ease;
+}
+
+.projetos-card:hover{
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2);
+    transform: translateY(-10px) scale(1.03);
+}
+
+.info-projetos{
+    margin-bottom: 5px;
+}
+
+.projetos-link{
+    text-decoration: none;
+    color: var(--claro);
+}
+
+.projetos-link:hover{
+    text-decoration: double;
+}
+
+.paragrafo-projeto{
+    color: rgba(226, 232, 240, 0.8);
+    line-height: 1.25rem;
+}
+
+/*Formatação para seçãp de contato*/
+.formulario-contato{
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+    padding: 2rem;
+    border: 1px solid var(--vidro);
+    border-radius: 16px;
+}
+
+.grupo-form{
+    margin-bottom: 1.5rem;
+}
+
+.campo-form{
+    width: 100%;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.botao-form{
+    color: var(--claro);
+    background: linear-gradient(45deg, var(--primaria), var(--secundaria));
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: all 0.5s ease;
+}
+
+.botao-form:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.5);
+}
